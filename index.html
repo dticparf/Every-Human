@@ -1,77 +1,398 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Every Human | Coming Soon</title>
-  <meta name="description" content="Every Human — a program of Cerebral Palsy Alliance Research Foundation. Coming soon.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --green: #288537;      /* CPARF green (logo, buttons) */
-      --lime: #84bd00;       /* CPARF footer labels */
-      --orange: #f6863e;     /* CPARF donate orange */
-      --text: #54585a;       /* CPARF body gray */
-      --footer-bg: #131914;  /* CPARF footer */
-      --heading: "Raleway", "Helvetica Neue", Arial, sans-serif;
-      --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      display: flex; flex-direction: column; min-height: 100vh;
-      font-family: var(--body); color: var(--text); background: #fff; line-height: 1.5;
-    }
-    header { padding: 28px 16px 0; display: flex; justify-content: center; }
-    header img { width: 180px; height: auto; display: block; }
-    main {
-      flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      text-align: center; padding: 64px 16px 80px;
-    }
-    .badge {
-      display: inline-block; background: var(--orange); color: #fff;
-      font-family: var(--heading); font-weight: 800; font-size: 0.85rem;
-      letter-spacing: 0.18em; text-transform: uppercase;
-      padding: 8px 20px; border-radius: 100px; margin-bottom: 28px;
-    }
-    h1 {
-      font-family: var(--heading); font-weight: 800; color: var(--green);
-      font-size: clamp(3rem, 11vw, 6.5rem); line-height: 1; letter-spacing: -0.01em;
-      margin-bottom: 24px;
-    }
-    .rule { width: 72px; height: 4px; background: var(--lime); border-radius: 2px; margin: 0 auto 24px; }
-    .tagline {
-      font-family: var(--heading); font-weight: 600;
-      font-size: clamp(1.1rem, 2.6vw, 1.5rem); max-width: 34ch;
-    }
-    footer { background: var(--footer-bg); color: #fff; padding: 40px 16px; text-align: center; font-size: 1rem; }
-    footer address { font-style: normal; margin-bottom: 14px; line-height: 1.6; }
-    footer p { margin-top: 6px; }
-    footer .label { color: var(--lime); }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Every Human | Design for disability. Build for every human.</title><meta name="description" content="Every Human backs disabled founders and the startups building technology for people with disabilities, and brings that work to the communities who need it."><link rel="canonical" href="https://foreveryhuman.org/"><meta property="og:type" content="website"><meta property="og:title" content="Every Human | Design for disability. Build for every human."><meta property="og:description" content="Every Human backs disabled founders and the startups building technology for people with disabilities, and brings that work to the communities who need it."><meta property="og:url" content="https://foreveryhuman.org/"><meta property="og:image" content="https://foreveryhuman.org/assets/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#192f5c"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Organetto";src:url("/assets/fonts/organetto-light-webfont.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Organetto";src:url("/assets/fonts/organetto-regular-webfont.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Organetto";src:url("/assets/fonts/organetto-bold-webfont.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Organetto";src:url("/assets/fonts/organetto-ultrabold-webfont.woff2") format("woff2");font-weight:800;font-display:swap}
+body{margin:0;background:#192f5c}
+a{color:inherit}a:hover{opacity:.85}
+.pill:hover{filter:brightness(1.08)}
+.pill:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #60c6f8;outline-offset:2px;box-shadow:0 0 0 2px #192f5c,0 0 0 7px #60c6f8}
+.skip{position:absolute;left:16px;top:-60px;background:#c2dd8e;color:#192f5c;padding:12px 20px;border-radius:999px;font-weight:700;z-index:10}
+.skip:focus{top:16px}
+@media (max-width:760px){.whyrow{grid-template-columns:64px minmax(0,1fr)!important}.whyrow p{grid-column:2}}
+@media (max-width:900px){.band{height:auto!important;display:flex;flex-direction:column}.band>img{position:static!important;height:320px!important}.band .scrim{display:none}.bbox{position:static!important;transform:none!important;width:auto!important;border-radius:0!important;box-shadow:none!important}.bbody{padding:28px 24px 32px!important}.wallimg{object-position:12% 40%!important}}.ctab:hover{background:#ffffff!important}
+.stats{background:#ffffff!important}.stats>li{box-shadow:1px 0 0 rgba(25,47,92,.15),0 1px 0 rgba(25,47,92,.15)}.miles{background:transparent!important}.miles>li{box-shadow:1px 0 0 rgba(255,255,255,.18),0 1px 0 rgba(255,255,255,.18)}
+@media (max-width:900px){.gi{grid-template-columns:1fr!important}}
+@media (max-width:600px){.hrow{flex-wrap:wrap;row-gap:16px!important}.hrow>div{flex-basis:100%!important}.whyrow p{grid-column:1/-1!important}}
+@media (max-width:1100px){.fan{display:none!important}.hcard{height:auto!important}.htext{padding:56px 24px!important}.pcol{flex-basis:100%!important;padding-top:24px!important;background:linear-gradient(#192f5c 0 20%,#60c6f8 20% 40%,#d94f85 40% 60%,#f1aa5a 60% 80%,#c2dd8e 80%)}.pcol img{height:auto!important;width:min(480px,100%)!important}.hnote{position:static!important;order:3;flex-basis:100%;padding:20px 24px 28px;box-sizing:border-box}}
+
+.nl-form input:focus-visible,.nl-form button:focus-visible{outline:3px solid #192f5c;outline-offset:3px}.nl-form button:hover{background:#0f1f40}.nl-form input[aria-invalid="true"]{border-color:#a3123f;box-shadow:0 0 0 2px #a3123f}</style>
 </head>
-<body>
-  <header>
-    <img src="cparf-logo.png" alt="CPARF — Cerebral Palsy Alliance Research Foundation" width="800" height="203">
-  </header>
+<body style="margin:0">
+<div style="font-family: Montserrat, system-ui, sans-serif; color: #192f5c; background: #ffffff; position: relative; min-width: 0;">
+<a class="skip" href="#main">Skip to content</a>
 
-  <main>
-    <span class="badge">Coming Soon</span>
-    <h1>Every Human</h1>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="tagline">A Program of Cerebral Palsy Alliance Research Foundation</p>
-  </main>
+<header style="background: #192f5c; padding: 20px clamp(16px, 5vw, 80px);">
+<nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px;">
+<a href="/" aria-label="Every Human home" style="display: block; line-height: 0;"><img src="/assets/img/every-human-logotype-rgb-full-logo-horizontal-lime.webp" alt="Every Human" style="height: 34px; width: auto;"></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 600; color: #ffffff;">
+<a href="/portfolio" style="text-decoration: none; padding: 10px 0;">Portfolio</a>
+<a href="/accelerator" style="text-decoration: none; padding: 10px 0;">Accelerator</a>
+<a href="/community" style="text-decoration: none; padding: 10px 0;">Community</a>
+<a href="/about" style="text-decoration: none; padding: 10px 0;">About Us</a>
+<a class="pill" href="/give" style="text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 13px 22px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Give</a>
+</div>
+</nav>
+</header>
 
-  <footer>
-    <address>
-      CPARF<br>
-      500 7th Avenue<br>
-      8th Floor<br>
-      New York, NY 10018
-    </address>
-    <p><span class="label">EIN:</span> 47-4851754</p>
-    <p>CFC #86542</p>
-  </footer>
+<main id="main">
+<section aria-labelledby="hero-h" style="background: #ffffff; padding: 24px clamp(16px, 2vw, 24px);">
+<div class="hcard" style="position: relative; max-width: 1440px; margin: 0 auto; height: 640px; background: #192f5c; border-radius: 24px; overflow: hidden; display: flex; flex-wrap: wrap; align-items: stretch;">
+<svg class="fan" aria-hidden="true" viewBox="0 0 1440 640" preserveAspectRatio="xMaxYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;">
+<defs>
+<linearGradient id="fadeIn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".3" stop-color="#fff" stop-opacity="1"></stop><stop offset="1" stop-color="#fff" stop-opacity="1"></stop></linearGradient>
+<mask id="fadeMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="640"><rect x="0" y="0" width="1440" height="640" fill="url(#fadeIn)"></rect></mask>
+</defs>
+<g mask="url(#fadeMask)" stroke="#192f5c" stroke-width="3">
+<path d="M0,518 L560,518 C820,518 760,0 1020,0 L1440,0 L1440,160 L1020,160 C820,160 820,527 560,527 L0,527 Z" fill="#60c6f8"></path>
+<path d="M0,527 L560,527 C820,527 820,160 1020,160 L1440,160 L1440,320 L1020,320 C840,320 840,536 560,536 L0,536 Z" fill="#d94f85"></path>
+<path d="M0,536 L560,536 C840,536 840,320 1020,320 L1440,320 L1440,480 L1020,480 C860,480 860,545 560,545 L0,545 Z" fill="#f1aa5a"></path>
+<path d="M0,545 L560,545 C860,545 860,480 1020,480 L1440,480 L1440,640 L1020,640 C860,640 860,554 560,554 L0,554 Z" fill="#c2dd8e"></path>
+</g>
+</svg>
+<div class="htext" style="position: relative; flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 24px; padding: 0 0 120px clamp(24px, 6vw, 96px); box-sizing: border-box;">
+<h1 id="hero-h" style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.05; text-transform: uppercase; color: #c2dd8e;"><span style="display: block;">Design for disability.</span> <span style="display: block;">Build for every human.</span></h1>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 28px; font-weight: 500; color: #ffffff;">We back the founders creating technology that puts people in charge of their own lives, and we work to make that technology affordable and easy to find.</p>
+<a class="pill" href="/ces" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Meet us at CES 2027<span style="width: 36px; height: 36px; border-radius: 50%; background: #192f5c; color: #c2dd8e; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<p class="hnote" style="position: absolute; left: clamp(24px, 6vw, 96px); bottom: 32px; margin: 0; font-size: 15px; line-height: 22px; font-weight: 500; color: #ffffff; z-index: 1;">Meet Every Human, the new name for Remarkable U.S.</p>
+<div class="pcol" style="position: relative; flex: 0 1 580px; min-width: 0; display: flex; justify-content: center; align-items: flex-end; padding-top: 40px; box-sizing: border-box;">
+<img src="/assets/img/ud22-hero.webp" alt="A laughing man in an orange beanie and an Every Human T-shirt crosses his arms, one of them a prosthetic hand" style="width: auto; max-width: 100%; height: 600px; max-height: 100%; object-fit: contain; object-position: 50% 100%; display: block;">
+</div>
+</div>
+</section>
+
+<section aria-labelledby="do-h" style="background: #ffffff; color: #192f5c; padding: clamp(40px, 5vw, 64px) clamp(16px, 2vw, 24px) 24px; display: flex; flex-direction: column; gap: clamp(24px, 3vw, 32px);">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box;"><h2 id="do-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase;">What we do.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<div style="display: flex; flex-direction: column; gap: 24px; max-width: 1440px; width: 100%; margin: 0 auto;">
+<div class="band" style="position: relative; height: 620px; border-radius: 24px; overflow: hidden; background: #192f5c;">
+<img src="/assets/img/founder-trim.webp" alt="A smiling founder holds up a tablet" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 25% 40%; display: block;">
+<div class="scrim" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(25,47,92,.55) 0%, rgba(25,47,92,.15) 40%, rgba(25,47,92,0) 60%);"></div>
+<div class="bbox" style="position: absolute; left: clamp(24px, 6vw, 96px); top: 50%; transform: translateY(-50%); width: 500px; box-sizing: border-box; background: #192f5c; color: #ffffff; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(10,20,45,.55), 0 8px 20px -8px rgba(10,20,45,.35);">
+<div aria-hidden="true" style="display: flex; height: 8px;"><span style="flex: 4; background: #60c6f8;"></span><span style="flex: 1; background: #d94f85;"></span><span style="flex: 1; background: #f1aa5a;"></span><span style="flex: 1; background: #c2dd8e;"></span></div>
+<div class="bbody" style="padding: 40px 48px 44px; display: flex; flex-direction: column; gap: 22px;">
+<h3 style="margin: 0; display: flex; flex-direction: column; gap: 22px;">
+<img src="/assets/img/up-tech-fulllogotype-block-lightblue.webp" alt="Tech for Every Human" style="width: 320px; max-width: 100%; height: auto; display: block;">
+</h3>
+<div aria-hidden="true" style="height: 1px; background: rgba(255,255,255,.28);"></div>
+<p style="margin: 0; font-size: 19px; line-height: 30px; font-weight: 500;">We support and invest in startups building with disability in mind.</p>
+<a href="/accelerator" class="ctab" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Programs for Startups<span style="width: 36px; height: 36px; border-radius: 50%; background: #192f5c; color: #c2dd8e; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+</div>
+</div>
+<div class="band" style="position: relative; height: 620px; border-radius: 24px; overflow: hidden; background: #192f5c;">
+<img src="/assets/img/wall.webp" alt="A smiling woman in a pink beanie, blue cardigan and striped dress stands with her red rollator outside a shop window painted with flowers" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block;" class="wallimg">
+<div class="scrim" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(270deg, rgba(25,47,92,.55) 0%, rgba(25,47,92,.15) 40%, rgba(25,47,92,0) 60%);"></div>
+<div class="bbox" style="position: absolute; right: clamp(24px, 6vw, 96px); top: 50%; transform: translateY(-50%); width: 500px; box-sizing: border-box; background: #f1aa5a; color: #192f5c; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(10,20,45,.55), 0 8px 20px -8px rgba(10,20,45,.35);">
+<div aria-hidden="true" style="display: flex; height: 8px;"><span style="flex: 4; background: #192f5c;"></span><span style="flex: 1; background: #60c6f8;"></span><span style="flex: 1; background: #d94f85;"></span><span style="flex: 1; background: #c2dd8e;"></span></div>
+<div class="bbody" style="padding: 40px 48px 44px; display: flex; flex-direction: column; gap: 22px;">
+<h3 style="margin: 0; display: flex; flex-direction: column; gap: 22px;">
+<img src="/assets/img/up-access-fulllogotype-block-nightblue.webp" alt="Access for Every Human" style="width: 320px; max-width: 100%; height: auto; display: block;">
+</h3>
+<div aria-hidden="true" style="height: 1px; background: rgba(25,47,92,.35);"></div>
+<p style="margin: 0; font-size: 19px; line-height: 30px; font-weight: 500;">Through our free Disability Tech Index, we help people find and afford the solutions that work for their needs.</p>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; border: 2px solid #192f5c; border-radius: 999px; padding: 14px 22px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #192f5c;"></span>Coming Soon</span>
+</div>
+</div>
+</div>
+<div class="band" style="position: relative; height: 620px; border-radius: 24px; overflow: hidden; background: #192f5c;">
+<img src="/assets/img/community114.webp" alt="A woman in a wheelchair and her companion pause on a rocky desert overlook under a wide blue sky" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 65%; display: block;">
+<div class="scrim" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(25,47,92,.55) 0%, rgba(25,47,92,.15) 40%, rgba(25,47,92,0) 60%);"></div>
+<div class="bbox" style="position: absolute; left: clamp(24px, 6vw, 96px); top: 50%; transform: translateY(-50%); width: 500px; box-sizing: border-box; background: #192f5c; color: #ffffff; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(10,20,45,.55), 0 8px 20px -8px rgba(10,20,45,.35);">
+<div aria-hidden="true" style="display: flex; height: 8px;"><span style="flex: 4; background: #d94f85;"></span><span style="flex: 1; background: #60c6f8;"></span><span style="flex: 1; background: #f1aa5a;"></span><span style="flex: 1; background: #c2dd8e;"></span></div>
+<div class="bbody" style="padding: 40px 48px 44px; display: flex; flex-direction: column; gap: 22px;">
+<h3 style="margin: 0; display: flex; flex-direction: column; gap: 22px;">
+<img src="/assets/img/up-care-white.webp" alt="Care for Every Human" style="width: 320px; max-width: 100%; height: auto; display: block;">
+</h3>
+<div aria-hidden="true" style="height: 1px; background: rgba(255,255,255,.28);"></div>
+<p style="margin: 0; font-size: 19px; line-height: 30px; font-weight: 500;">We design with, not for, the community through co-design, community roundtables and initiatives that focus on barriers to access, and solutions that are considerate of culture and place.</p>
+<a href="/community" class="ctab" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">See our community work<span style="width: 36px; height: 36px; border-radius: 50%; background: #192f5c; color: #c2dd8e; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="why-h" style="padding: clamp(56px, 7vw, 104px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 3vw, 40px);">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); width: 100%;"><h2 id="why-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase;">We believe.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<div>
+<div class="whyrow" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 48px); align-items: start; padding: 44px 0; border-top: 1px solid rgba(25,47,92,.18);">
+<svg aria-hidden="true" width="64" height="40" viewBox="0 0 64 40" style="display: block;"><defs><clipPath id="wb0"><circle cx="20" cy="20" r="20"></circle></clipPath></defs><circle cx="20" cy="20" r="20" fill="#60c6f8"></circle><circle cx="44" cy="20" r="20" fill="#d94f85"></circle><circle cx="44" cy="20" r="20" fill="#8d4fd9" clip-path="url(#wb0)"></circle></svg>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(22px, 2vw, 28px); line-height: 1.12; padding-top: 4px; text-transform: uppercase;">Access should be a common good</h3>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">We want the support people need to live life on their own terms to be so commonplace that it's considered just another public utility. No need should be so ‘exceptional’ or ‘special’ or ‘outside the norm’ that it justifies exclusion. We see need as human, and access as common.</p>
+</div>
+<div class="whyrow" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 48px); align-items: start; padding: 44px 0; border-top: 1px solid rgba(25,47,92,.18);">
+<svg aria-hidden="true" width="64" height="40" viewBox="0 0 64 40" style="display: block;"><defs><clipPath id="wb1"><circle cx="20" cy="20" r="20"></circle></clipPath></defs><circle cx="20" cy="20" r="20" fill="#d94f85"></circle><circle cx="44" cy="20" r="20" fill="#f1aa5a"></circle><circle cx="44" cy="20" r="20" fill="#f18b5a" clip-path="url(#wb1)"></circle></svg>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(22px, 2vw, 28px); line-height: 1.12; padding-top: 4px; text-transform: uppercase;">Generic solutions are not human solutions</h3>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">We believe that every human deserves to be a full and whole participant in their life, their community, and their culture. One size does not fit all, and no one solution will either, but the creativity that comes with envisioning whole-human solutions is a building block of the world we want to see, one where societal barriers don’t dictate the life you get to lead.</p>
+</div>
+<div class="whyrow" style="display: grid; grid-template-columns: 64px minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 48px); align-items: start; padding: 44px 0; border-top: 1px solid rgba(25,47,92,.18); border-bottom: 1px solid rgba(25,47,92,.18);">
+<svg aria-hidden="true" width="64" height="40" viewBox="0 0 64 40" style="display: block;"><defs><clipPath id="wb2"><circle cx="20" cy="20" r="20"></circle></clipPath></defs><circle cx="20" cy="20" r="20" fill="#f1aa5a"></circle><circle cx="44" cy="20" r="20" fill="#c2dd8e"></circle><circle cx="44" cy="20" r="20" fill="#e4f200" clip-path="url(#wb2)"></circle></svg>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(22px, 2vw, 28px); line-height: 1.12; padding-top: 4px; text-transform: uppercase;">Disability is where good design begins</h3>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">We use the lens of disability to creatively run programs that enable whole-human participation in communities, from inclusive technology to affordability and from structural barriers to cultural ones. Our work looks holistically at what needs to be in place to enable participation for every human in all aspects of life.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Quote from Kari Pederson" style="background: #60c6f8; color: #192f5c; padding: clamp(56px, 7vw, 96px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px, 6vw, 88px);">
+<div style="flex: 0 1 300px; min-width: 0;">
+<img src="/assets/img/kari.webp" alt="Kari Pederson laughing in a denim jacket in front of a bank of yellow flowers" style="width: 300px; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 52% 40%; border-radius: 24px; display: block; box-shadow: 0 30px 60px -28px rgba(25,47,92,.55);">
+</div>
+<figure style="flex: 1 1 520px; margin: 0; display: flex; flex-direction: column; gap: 28px;">
+<div aria-hidden="true" style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: 96px; line-height: .6; color: #192f5c; height: 48px;">“</div>
+<blockquote style="margin: 0; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.5; font-weight: 500;">What I love about your work as a person with a disability is that it makes me feel like this journey doesn't have to be so hard. Not only because of the products out there to help, and the really smart people who care, but because the whole organization really cares about making life better for disabled people.</blockquote>
+<figcaption style="display: flex; align-items: center; gap: 14px; font-size: 16px; line-height: 24px;"><span aria-hidden="true" style="width: 40px; height: 2px; background: #192f5c; flex: none;"></span><span><strong>Kari Pederson</strong>, Researcher and Clinical Social Worker</span></figcaption>
+</figure>
+</div>
+</section>
+<section aria-labelledby="impact-h" style="padding: clamp(56px, 7vw, 104px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 3vw, 40px);">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); width: 100%;"><h2 id="impact-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase;">Our impact.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<p style="margin: 0; max-width: 820px; font-size: clamp(19px, 1.6vw, 22px); line-height: 1.5; font-weight: 500;">We measure our work by one thing: whether someone is more fully part of their own life. Here's what that looks like so far.</p>
+<div style="border-radius: 24px; overflow: hidden; border: 1px solid rgba(25,47,92,.15); box-shadow: 0 24px 48px -28px rgba(25,47,92,.35);">
+<ul class="stats" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: rgba(25,47,92,.15);">
+<li style="background: #ffffff; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #60c6f8;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 2.6vw, 40px); line-height: 1; white-space: nowrap;">23</span>
+<span style="font-size: 16px; line-height: 24px; max-width: 220px;">startups backed in the U.S.</span>
+</li>
+<li style="background: #ffffff; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #d94f85;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 2.6vw, 40px); line-height: 1; white-space: nowrap;">$62.9M</span>
+<span style="font-size: 16px; line-height: 24px; max-width: 220px;">raised by our alumni</span>
+</li>
+<li style="background: #ffffff; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #f1aa5a;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 2.6vw, 40px); line-height: 1; white-space: nowrap;">45</span>
+<span style="font-size: 16px; line-height: 24px; max-width: 220px;">patents granted</span>
+</li>
+<li style="background: #ffffff; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #c2dd8e;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 2.6vw, 40px); line-height: 1; white-space: nowrap;">240,000+</span>
+<span style="font-size: 16px; line-height: 24px; max-width: 220px;">disabled lives impacted</span>
+</li>
+<li style="background: #ffffff; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #192f5c;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 2.6vw, 40px); line-height: 1; white-space: nowrap;">1 in 4</span>
+<span style="font-size: 16px; line-height: 24px; max-width: 220px;">people working at our portfolio companies is disabled</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="startups-h" style="background: #192f5c; color: #ffffff; padding: clamp(56px, 7vw, 104px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px;">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); width: 100%;"><h2 id="startups-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #c2dd8e;">Meet our startups.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 20px; flex: 1 1 560px; max-width: 820px;">
+<p style="margin: 0; font-size: 20px; line-height: 30px; font-weight: 600;">Every company we back started with a real gap in someone's life.</p>
+<p style="margin: 0; font-size: 16px; line-height: 26px;">A dad who wouldn't wait for someone else to make his daughter's wheelchair safer. A granddaughter who wanted her fiercely independent grandmother to get dressed without pain. A blind technologist determined that anyone who is blind could leave home without hesitation.</p>
+</div>
+<a class="pill ctab" href="/portfolio" style="flex: none; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 8px 8px 8px 26px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">See our full portfolio<span style="width: 40px; height: 40px; border-radius: 50%; background: #192f5c; color: #c2dd8e; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px;">
+
+<li style="background: #ffffff; color: #192f5c; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;">
+<img src="/assets/img/luci-hp.webp" alt="A woman in a pink jacket and red boots sits in a power wheelchair holding her dog" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block;">
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 10px;">
+<div aria-hidden="true" style="height: 6px; width: 48px; border-radius: 999px; background: #60c6f8;"></div>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.1; text-transform: uppercase;">LUCI</h3>
+<p style="margin: 0; font-size: 16px; line-height: 24px;">Smarter, safer power wheelchairs</p>
+</div>
+</li>
+
+<li style="background: #ffffff; color: #192f5c; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;">
+<img src="/assets/img/springrose-hp.webp" alt="A smiling woman with grey hair fastens an adaptive bra" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block;">
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 10px;">
+<div aria-hidden="true" style="height: 6px; width: 48px; border-radius: 999px; background: #d94f85;"></div>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.1; text-transform: uppercase;">Springrose</h3>
+<p style="margin: 0; font-size: 16px; line-height: 24px;">Adaptive bras designed with women with limited mobility</p>
+</div>
+</li>
+
+<li style="background: #ffffff; color: #192f5c; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column;">
+<img src="/assets/img/souvik-paul-aurie.webp" alt="A founder holds up the Aurie device" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 55%; display: block;">
+<div style="padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 10px;">
+<div aria-hidden="true" style="height: 6px; width: 48px; border-radius: 999px; background: #f1aa5a;"></div>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.1; text-transform: uppercase;">Aurie</h3>
+<p style="margin: 0; font-size: 16px; line-height: 24px;">Reusable catheters that cut infection risk</p>
+</div>
+</li>
+
+</ul>
+</div>
+</section>
+
+<section aria-label="Quote from Arman Nobari" style="padding: clamp(56px, 7vw, 96px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: clamp(40px, 6vw, 88px);">
+<figure style="flex: 1 1 520px; margin: 0; display: flex; flex-direction: column; gap: 28px;">
+<div aria-hidden="true" style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: 96px; line-height: .6; color: #d94f85; height: 48px;">“</div>
+<blockquote style="margin: 0; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.5; font-weight: 500;">The accelerator was one of the best experiences I've had in my life. The reason it moved the needle for us is the mix of operational growth, vulnerability, skill sharpening in key areas, elements of play, really scholarly learning and preparation, and doing your homework because you've agreed to an obligation to show up. It is some of the most human-centered entrepreneurship material I've ever experienced.</blockquote>
+<figcaption style="display: flex; align-items: center; gap: 14px; font-size: 16px; line-height: 24px;"><span aria-hidden="true" style="width: 40px; height: 2px; background: #192f5c; flex: none;"></span><span><strong>Arman Nobari</strong>, Founder, Mido (2024 Alum)</span></figcaption>
+</figure>
+<div style="flex: 0 1 300px; min-width: 0;">
+<img src="/assets/img/arman.webp" alt="Arman Nobari laughing in a black T-shirt on a sunny terrace with trees behind him" style="width: 300px; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 24px; display: block; box-shadow: 0 30px 60px -28px rgba(25,47,92,.45);">
+</div>
+</div>
+</section>
+
+<section id="story" aria-labelledby="story-h" style="background: #192f5c; color: #ffffff; padding: clamp(56px, 7vw, 104px) clamp(16px, 5vw, 80px); overflow: hidden;">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(32px, 4vw, 48px);">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); width: 100%;"><h2 id="story-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; color: #c2dd8e;">Our story.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<div style="display: flex; flex-wrap: wrap-reverse; align-items: center; gap: clamp(40px, 5vw, 80px);">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+<p style="margin: 0; font-size: clamp(22px, 2vw, 28px); line-height: 1.3; font-weight: 600;">From Remarkable U.S. to Every Human.</p>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">Remarkable Australia, a program of the Cerebral Palsy Alliance, started in 2016, with the mission of empowering Disability Tech innovators by providing the training, capital and networks they need to create a future that is accessible, equitable and inclusive for all. It is one of the longest-running disability-tech accelerators in the world and has supported over 150 startups. In 2022, Cerebral Palsy Alliance Research Foundation (a N.Y. based nonprofit) launched the U.S. arm of the Remarkable Accelerator in partnership with the team in Sydney.</p>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">We are honored to have worked alongside Remarkable Australia over the last five years to build Remarkable here in the U.S. While our name may be changing, our roots and connection stay strong. In that time, we have built strong U.S.-focused programs and gradually shaped our work to fit the places where our founders build. After years of working together under the same name, we are excited to spread our wings under our new name, Every Human.</p>
+<p style="margin: 0; font-size: 17px; line-height: 28px;">Every Human brings the same high-caliber work we did under the Remarkable U.S. banner, plus some exciting new programs launching in the new year. We continue to collaborate closely with Remarkable and the +N Network, and we see this as a natural evolution for a growing nonprofit.</p>
+<a href="/about" class="ctab" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #c2dd8e; color: #192f5c; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Read our full story<span style="width: 36px; height: 36px; border-radius: 50%; background: #192f5c; color: #c2dd8e; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<div style="flex: 0 1 520px; min-width: 0; border-radius: 24px; overflow: hidden; box-shadow: 0 30px 60px -24px rgba(0,0,0,.5);">
+<img src="/assets/img/tech-summit-group-photo-fully-centered.webp" alt="The Remarkable U.S. team and founders at the Tech Summit" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;">
+<div aria-hidden="true" style="display: flex; height: 8px;"><span style="flex: 1; background: #60c6f8;"></span><span style="flex: 1; background: #d94f85;"></span><span style="flex: 1; background: #f1aa5a;"></span><span style="flex: 1; background: #c2dd8e;"></span></div>
+</div>
+</div>
+<ol class="miles" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.18); border-radius: 24px; overflow: hidden;">
+<li style="padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 10px; background: #192f5c;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #60c6f8;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(26px, 2.4vw, 34px); line-height: 1; color: #c2dd8e;">2016</span>
+<span style="font-size: 16px; line-height: 24px;">Remarkable Australia launches in Sydney, now 150+ startups supported</span>
+</li>
+<li style="padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 10px; background: #192f5c;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #d94f85;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(26px, 2.4vw, 34px); line-height: 1; color: #c2dd8e;">2022</span>
+<span style="font-size: 16px; line-height: 24px;">Cerebral Palsy Alliance Research Foundation launches Remarkable U.S.</span>
+</li>
+<li style="padding: 28px clamp(20px, 2.4vw, 32px); display: flex; flex-direction: column; gap: 10px; background: #192f5c;">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #f1aa5a;"></span>
+<span style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: clamp(26px, 2.4vw, 34px); line-height: 1; color: #c2dd8e;">Today</span>
+<span style="font-size: 16px; line-height: 24px;">Remarkable U.S. becomes Every Human</span>
+</li>
+</ol>
+</div>
+</section>
+
+<section aria-label="Quote from Bethanie Couri" style="padding: clamp(56px, 7vw, 96px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(40px, 6vw, 88px);">
+<div style="flex: 0 1 300px; min-width: 0;">
+<img src="/assets/img/beth.webp" alt="Bethanie Couri smiling in a light blue top against a purple backdrop" style="width: 300px; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 24px; display: block; box-shadow: 0 30px 60px -28px rgba(25,47,92,.45);">
+</div>
+<figure style="flex: 1 1 520px; margin: 0; display: flex; flex-direction: column; gap: 28px;">
+<div aria-hidden="true" style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: 96px; line-height: .6; color: #d94f85; height: 48px;">“</div>
+<blockquote style="margin: 0; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.5; font-weight: 500;">In the first interview, you said to us, ‘OK, that was a great answer, but cutting through the BS, what's the real answer?’ It was clear you really believed the world needed our product, but to make that happen, you knew you had to be in the weeds with us. A lot of the other accelerators we've been through kind of gloss over the surface. They accept the startup-pristine answer. You guys got into the heart of it and consistently pushed us to be better.</blockquote>
+<figcaption style="display: flex; align-items: center; gap: 14px; font-size: 16px; line-height: 24px;"><span aria-hidden="true" style="width: 40px; height: 2px; background: #192f5c; flex: none;"></span><span><strong>Bethanie Couri</strong>, Co-Founder, We Hear You (2023 Alum)</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section aria-label="Quote from Justin Dart Jr." style="background: #192f5c; color: #ffffff; padding: clamp(48px, 5vw, 72px) clamp(16px, 5vw, 80px); overflow: hidden;">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(48px, 6vw, 96px);">
+<figure style="flex: 1 1 520px; margin: 0; display: flex; flex-direction: column; gap: 22px;">
+<div aria-hidden="true" style="font-family: Organetto, Montserrat, sans-serif; font-weight: 800; font-size: 72px; line-height: .6; color: #d94f85; height: 36px;">“</div>
+<blockquote style="margin: 0; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.5; font-weight: 500;">I call for solidarity among all who love justice, all who love life, to create a revolution that will empower <span style="background-image: linear-gradient(90deg, #60c6f8 0 25%, #d94f85 25% 50%, #f1aa5a 50% 75%, #c2dd8e 75% 100%); background-size: 100% 5px; background-position: 0 100%; background-repeat: no-repeat; padding-bottom: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone;">every single human</span> being to govern his or her life, to govern the society and to be fully productive of life quality for self and for all.</blockquote>
+<figcaption style="display: flex; align-items: center; gap: 14px; font-family: Organetto, Montserrat, sans-serif; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; color: #c2dd8e;"><span aria-hidden="true" style="width: 40px; height: 2px; background: #c2dd8e;"></span>Justin Dart Jr., “Father of the ADA”</figcaption>
+</figure>
+<div style="flex: 0 1 280px; min-width: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 18px;">
+<div style="width: 280px; max-width: 100%; border-radius: 24px; overflow: hidden; flex: none; box-shadow: 0 30px 60px -24px rgba(0,0,0,.5);">
+<img src="/assets/img/dart-web.webp" alt="Justin Dart Jr. smiling in a cowboy hat with a disability-rights flag pin and red glasses" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; display: block;">
+<div aria-hidden="true" style="display: flex; height: 8px;"><span style="flex: 1; background: #60c6f8;"></span><span style="flex: 1; background: #d94f85;"></span><span style="flex: 1; background: #f1aa5a;"></span><span style="flex: 1; background: #c2dd8e;"></span></div>
+</div>
+<p style="margin: 0; width: 280px; max-width: 100%; text-align: left; font-size: 13px; line-height: 18px; color: rgba(255,255,255,.85);">Photo: John Mathew Smith &amp; <a href="https://www.celebrity-photos.com" style="color: inherit;">www.celebrity-photos.com</a> from Laurel Maryland, USA, <a href="https://creativecommons.org/licenses/by-sa/2.0" style="color: inherit;">CC BY-SA 2.0</a>, via Wikimedia Commons</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="involved-h" style="padding: clamp(56px, 7vw, 104px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 3vw, 40px);">
+<div class="hrow" style="display: flex; align-items: center; gap: clamp(20px, 3vw, 40px); width: 100%;"><h2 id="involved-h" style="margin: 0; flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1; text-transform: uppercase;">Help us make access ordinary.</h2><div aria-hidden="true" style="flex: 1; min-width: 48px; display: flex; flex-direction: column; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%);"><span style="height: 6px; background: #60c6f8;"></span><span style="height: 6px; background: #d94f85;"></span><span style="height: 6px; background: #f1aa5a;"></span><span style="height: 6px; background: #c2dd8e;"></span></div></div>
+<div class="gi" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+<div style="background: #ffffff; border: 1px solid rgba(25,47,92,.15); border-radius: 24px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px; box-shadow: 0 24px 48px -28px rgba(25,47,92,.35);">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #60c6f8;"></span>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; text-transform: uppercase;">Building something?</h3>
+<p style="margin: 0; font-size: 17px; line-height: 27px; flex-grow: 1;">We back founders whose products are ready for people's hands.</p>
+<a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLScCKi7m62FTCfWdmAQ3hwcwvLYDO-c9qH8kzJtfr92NE2Fp8Q/viewform" style="align-self: flex-start; margin-top: 6px; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #192f5c; color: #ffffff; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Apply to the accelerator<span style="width: 36px; height: 36px; border-radius: 50%; background: #c2dd8e; color: #192f5c; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(25,47,92,.15); border-radius: 24px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px; box-shadow: 0 24px 48px -28px rgba(25,47,92,.35);">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #d94f85;"></span>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; text-transform: uppercase;">Want to back this work?</h3>
+<p style="margin: 0; font-size: 17px; line-height: 27px; flex-grow: 1;">Partner with us as a funder, company, or community organization.</p>
+<a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSe_ovxTslA5qP3AW5PhzJH9ySgQLXb3i0m7nO6uPuxyfu7vbA/viewform" style="align-self: flex-start; margin-top: 6px; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #192f5c; color: #ffffff; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Partner with us<span style="width: 36px; height: 36px; border-radius: 50%; background: #c2dd8e; color: #192f5c; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(25,47,92,.15); border-radius: 24px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 14px; box-shadow: 0 24px 48px -28px rgba(25,47,92,.35);">
+<span aria-hidden="true" style="width: 40px; height: 6px; border-radius: 999px; background: #f1aa5a;"></span>
+<h3 style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; text-transform: uppercase;">Want to stay in the loop?</h3>
+<p style="margin: 0; font-size: 17px; line-height: 27px; flex-grow: 1;">Get stories from our founders and community.</p>
+<a class="pill" href="#nl-name" style="align-self: flex-start; margin-top: 6px; display: inline-flex; align-items: center; gap: 14px; text-decoration: none; background: #192f5c; color: #ffffff; border-radius: 999px; padding: 8px 8px 8px 24px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;">Join our newsletter<span style="width: 36px; height: 36px; border-radius: 50%; background: #c2dd8e; color: #192f5c; display: inline-flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="background: #192f5c; color: #ffffff;">
+<section id="newsletter" aria-labelledby="nl-h" style="background: #c2dd8e; color: #192f5c; border-bottom: 6px solid #192f5c; padding: clamp(40px, 5vw, 64px) clamp(16px, 5vw, 80px);">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px clamp(32px, 5vw, 80px);">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px;">
+<h2 id="nl-h" style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.08; text-transform: uppercase;">Stay in the loop.</h2>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 27px;">News on our founders, roundtables and disability technology.</p>
+</div>
+<form class="nl-form" novalidate style="flex: 1 1 600px; min-width: 0; margin: 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px;">
+<div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 6px;"><label for="nl-name" style="font-size: 15px; font-weight: 700;">Name</label><input id="nl-name" name="name" type="text" autocomplete="name" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 2px solid #192f5c; border-radius: 12px; background: #ffffff; color: #192f5c; font: inherit; font-size: 17px;"></div>
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 6px;"><label for="nl-email" style="font-size: 15px; font-weight: 700;">Email (required)</label><input id="nl-email" name="email" type="email" autocomplete="email" required aria-describedby="nl-status" style="box-sizing: border-box; width: 100%; min-height: 52px; padding: 0 16px; border: 2px solid #192f5c; border-radius: 12px; background: #ffffff; color: #192f5c; font: inherit; font-size: 17px;"></div>
+<button type="submit" style="flex: 0 0 auto; min-height: 52px; padding: 0 30px; border: 0; border-radius: 999px; background: #192f5c; color: #ffffff; font: inherit; font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; cursor: pointer;">Sign up</button>
+<p style="flex: 1 1 100%; margin: 0; font-size: 15px; line-height: 23px;">By signing up, you agree to get emails from Every Human. You can unsubscribe any time. Read <a href="https://cparf.org/privacy/" style="color: #192f5c; font-weight: 700; text-decoration: underline; text-underline-offset: 3px;">CPARF&rsquo;s privacy policy</a>.</p>
+<div id="nl-status" class="nl-status" role="status" aria-live="polite" style="flex: 1 1 100%; font-size: 16px; line-height: 24px; font-weight: 600;"></div>
+</form>
+</div>
+</section>
+<div aria-hidden="true" style="display: flex; height: 16px;"><div style="flex: 1; background: #60c6f8;"></div><div style="flex: 1; background: #d94f85;"></div><div style="flex: 1; background: #f1aa5a;"></div><div style="flex: 1; background: #c2dd8e;"></div></div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 64px clamp(16px, 5vw, 80px) 48px; display: flex; flex-direction: column; gap: 32px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px;">
+<img src="/assets/img/every-human-logotype-rgb-full-logo-horizontal-split-lime.webp" alt="Every Human" style="height: 40px; width: auto; max-width: 100%;">
+<p style="margin: 0; font-family: Organetto, Montserrat, sans-serif; font-weight: 700; font-size: 22px; text-transform: uppercase; color: #c2dd8e;">Life On Your Own Terms.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px;">
+<nav aria-label="Footer" style="flex: 1 1 420px; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 8px 28px; font-size: 15px; font-weight: 600;">
+<a href="/portfolio" style="text-decoration: none; padding: 8px 0;">Portfolio</a>
+<a href="/accelerator" style="text-decoration: none; padding: 8px 0;">Accelerator</a>
+<a href="/community" style="text-decoration: none; padding: 8px 0;">Community</a>
+<a href="/about" style="text-decoration: none; padding: 8px 0;">Our Story</a>
+</nav>
+<div style="flex: 0 1 auto; display: flex; flex-wrap: wrap; gap: 20px 48px; font-size: 14px; line-height: 22px; color: rgba(255,255,255,.85);">
+<address style="font-style: normal;"><strong style="color: #ffffff;">CPARF</strong><br>500 7th Avenue<br>8th Floor<br>New York, NY 10018</address>
+<p style="margin: 0;">EIN: 47-4851754<br>CFC #86542</p>
+<p style="margin: 0;"><strong style="color: #ffffff;">Contact</strong><br><a href="mailto:info@foreveryhuman.org" style="color: #ffffff; text-decoration: underline; text-underline-offset: 3px;">info@foreveryhuman.org</a><br><a href="https://www.instagram.com/for.every.human/" aria-label="Every Human on Instagram" style="color: #ffffff; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0 0 0 -10px; border-radius: 12px;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a></p>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,.3); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; line-height: 20px;">
+<p style="margin: 0; font-style: italic;">Every Human (formerly Remarkable U.S.) is a program of Cerebral Palsy Alliance Research Foundation.</p>
+<p style="margin: 0;">for<strong>every</strong>human.org</p>
+</div>
+</div>
+</footer>
+</div>
+<script>(function(){var C={"action":"https://docs.google.com/forms/d/e/1FAIpQLSc5P1NO1k6wDIACQ62Q7tLFP-erSVCom3xFcJdQkJUl6NLn0g/formResponse","name":"entry.542213775","email":"entry.842702822"};
+document.querySelectorAll('.nl-form').forEach(function(f){
+var st=f.querySelector('.nl-status'),em=f.querySelector('input[type=email]'),nm=f.querySelector('input[name=name]'),btn=f.querySelector('button');
+function say(t){while(st.firstChild)st.removeChild(st.firstChild);var p=document.createElement('p');p.style.margin='0';p.textContent=t;st.appendChild(p);}
+f.addEventListener('submit',function(e){e.preventDefault();var v=em.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){em.setAttribute('aria-invalid','true');say('Please enter a valid email address, like name@example.com.');em.focus();return;}
+em.removeAttribute('aria-invalid');
+if(!C.action){say('Sign-up opens soon. To join the list now, email info@foreveryhuman.org.');return;}
+btn.disabled=true;say('Signing you up…');
+var d=new URLSearchParams();d.append(C.email,v);if(C.name&&nm.value.trim())d.append(C.name,nm.value.trim());
+fetch(C.action,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();say('Thank you, you’re signed up.');})
+.catch(function(){say('Something went wrong. Please try again, or email info@foreveryhuman.org.');})
+.then(function(){btn.disabled=false;});});});})();
+</script>
 </body>
 </html>
