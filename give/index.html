@@ -176,7 +176,7 @@ em.removeAttribute('aria-invalid');
 if(!C.action){say('Sign-up opens soon. To join the list now, email info@foreveryhuman.org.');return;}
 btn.disabled=true;say('Signing you up…');
 var d=new URLSearchParams();d.append(C.email,v);if(C.name&&nm.value.trim())d.append(C.name,nm.value.trim());
-fetch(C.action,{method:'POST',mode:'no-cors',body:d}).then(function(){f.reset();say('Thank you, you’re signed up.');})
+fetch(C.action,{method:'POST',mode:'no-cors',body:d}).then(function(){try{gtag('event','sign_up',{method:'newsletter'});}catch(x){}f.reset();say('Thank you, you’re signed up.');})
 .catch(function(){say('Something went wrong. Please try again, or email info@foreveryhuman.org.');})
 .then(function(){btn.disabled=false;});});});})();
 </script>
